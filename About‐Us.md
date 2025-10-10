@@ -10,4 +10,6 @@
 
 **Alex Qin**
 
+[Alex](https://www.linkedin.com/in/alex-qin-503088316/) is cool
+
 ### Core Members
