@@ -15,3 +15,7 @@
 **Jacob Yan**
 
 Jacob Yan is a computer science and statistics student at the University of Waterloo. With over 14 years of experience in piano performance, previous composing experience, and his involvement in choral groups and concert bands, Jacob hopes to combine his love for music with his experience in software development to contribute to PianoFi. With some experience in data science including projects involving deep learning, time series analysis, and building statistical models, he also hopes to learn more about applied AI and developing AI applications with real-world user impact.
+
+**Patrick Ma**
+
+[Patrick Maxiao Ma](https://www.linkedin.com/in/patrick-ma-2162752b3/) is a second-year Computer Science student at the University of Waterloo who has been playing piano for over fifteen years. Music has always been a big part of how he thinks and creates, and lately he has been exploring how AI can learn to understand it too. With experience in full-stack development and some background in machine learning, he enjoys turning creative ideas into working systems. For this project, he hopes to bring a mix of technical skills, curiosity, and musical intuition to help the team’s AI translate sound into something both accurate and beautiful.
