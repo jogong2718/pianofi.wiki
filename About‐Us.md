@@ -19,3 +19,7 @@ Jacob Yan is a computer science and statistics student at the University of Wate
 **Patrick Ma**
 
 [Patrick Maxiao Ma](https://www.linkedin.com/in/patrick-ma-2162752b3/) is a second-year Computer Science student at the University of Waterloo who has been playing piano for over fifteen years. Music has always been a big part of how he thinks and creates, and lately he has been exploring how AI can learn to understand it too. With experience in full-stack development and some background in machine learning, he enjoys turning creative ideas into working systems. For this project, he hopes to bring a mix of technical skills, curiosity, and musical intuition to help the team’s AI translate sound into something both accurate and beautiful.
+
+**Jerry Zhu**
+
+Jerry Zhu is a computer science and pure mathematics student at the University of Waterloo. With his experience with acapella (competing at collegiate level acapella), his 10+ year experience with band and choir, Jerry hopes to use his expertise in neural networks, transformers, and time series analysis towards the Pianofi project. Jerry is passionate about building music tools with AI.
