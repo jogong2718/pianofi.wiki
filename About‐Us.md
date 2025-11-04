@@ -23,3 +23,7 @@ Jacob Yan is a computer science and statistics student at the University of Wate
 **Jerry Zhu**
 
 Jerry Zhu is a computer science and pure mathematics student at the University of Waterloo. With his experience with acapella (competing at collegiate level acapella), his 10+ year experience with band and choir, Jerry hopes to use his expertise in neural networks, transformers, and time series analysis towards the Pianofi project. Jerry is passionate about building music tools with AI.
+
+**Ishaan Bansal**
+
+Ishaan Bansal is a Computer Science and Finance student at the University of Waterloo. With a strong background in software development and a growing interest in AI and data-driven decision-making, he’s passionate about exploring how technology can enhance creativity and real-world problem solving. Ishaan hopes to combine his technical experience with his curiosity for music and artificial intelligence to contribute meaningfully to PianoFi’s mission of blending art and innovation.
